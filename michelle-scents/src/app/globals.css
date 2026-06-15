@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pink: #F2BED1;
+  --color-beige-mid: #E8D5BB;
+  --color-beige-dark: #D4C5B1;
+  --color-text-dark: #1a1a1a;
+  
+  --font-lexend-exa: var(--font-lexend-exa), sans-serif;
+  --font-lemon-milk: var(--font-lemon-milk), sans-serif;
+  --font-lexend-mega: var(--font-lexend-mega), sans-serif;
+  --font-josefin-slab: var(--font-josefin-slab), serif;
+  --font-hubballi: var(--font-hubballi), sans-serif;
+  --font-krona-one: var(--font-krona-one), sans-serif;
+  --font-lancelot: var(--font-lancelot), serif;
+}
+
+:root {
+  --background: #E8D5BB;
+  --foreground: #1a1a1a;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-lexend-mega), sans-serif;
+}
+
